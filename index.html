@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIRONA - Fuegos Pirotécnicos Nacionales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d1a2e; /* Azul oscuro base */
+            color: #f0f0f0;
+        }
+        .hero-video-bg {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: translate(-50%, -50%);
+            z-index: -1;
+            filter: brightness(0.4);
+        }
+        .hero-section {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+        }
+        /* Animación de entrada */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .btn-primary {
+            @apply bg-orange-500 text-white font-bold py-3 px-8 rounded-full hover:bg-orange-600 transition-transform transform hover:scale-105 duration-300 shadow-lg;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <a href="https://wa.me/5218662362913?text=Hola,%20me%20gustaría%20cotizar%20un%20evento%20pirotécnico." target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg z-50 hover:bg-green-600 transition-transform transform hover:scale-110">
+        <i class="fab fa-whatsapp fa-2x"></i>
+    </a>
+
+    <header class="bg-black bg-opacity-50 fixed w-full top-0 z-40 backdrop-blur-sm">
+        <div class="container mx-auto flex justify-between items-center p-4 text-white">
+            <img src="image_bd5fe4.png" alt="Logo Pirona" class="h-12">
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#servicios" class="hover:text-orange-500 transition-colors">Servicios</a>
+                <a href="#galeria" class="hover:text-orange-500 transition-colors">Galería</a>
+                <a href="catalogo.html" class="hover:text-orange-500 transition-colors">Catálogo</a>
+                <a href="#contacto" class="hover:text-orange-500 transition-colors">Contacto</a>
+            </nav>
+            <a href="https://wa.me/5218662362913?text=Hola,%20me%20gustaría%20cotizar%20un%20evento%20pirotécnico." target="_blank" class="btn-primary hidden md:inline-block">
+                Cotiza tu Evento
+            </a>
+            <button id="menu-btn" class="md:hidden block text-white focus:outline-none">
+                 <i class="fas fa-bars fa-lg"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#servicios" class="block py-2 px-4 text-sm hover:bg-gray-700">Servicios</a>
+            <a href="#galeria" class="block py-2 px-4 text-sm hover:bg-gray-700">Galería</a>
+            <a href="catalogo.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Catálogo</a>
+            <a href="#contacto" class="block py-2 px-4 text-sm hover:bg-gray-700">Contacto</a>
+            <a href="https://wa.me/5218662362913?text=Hola,%20me%20gustaría%20cotizar%20un%20evento%20pirotécnico." target="_blank" class="block py-4 px-4 text-center bg-orange-500 font-bold">Cotiza tu Evento</a>
+        </div>
+    </header>
+
+    <section class="hero-section flex items-center justify-center text-center text-white">
+        <img src="video.gif" alt="Fondo animado de fuegos artificiales" class="hero-video-bg">
+        
+        <div class="z-10 fade-in-section is-visible">
+            <h1 class="text-4xl md:text-7xl font-bold mb-4 leading-tight">Creamos Espectáculos de Luz <br> Inolvidables</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">La magia de los fuegos artificiales para tu evento especial.</p>
+            <a href="#contacto" class="btn-primary text-lg">¡Ilumina Tu Celebración!</a>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="fade-in-section">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Nuestros Servicios Pirotécnicos</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto mb-12">Desde majestuosos castillos hasta shows musicales sincronizados, tenemos todo para hacer tu evento brillar.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-blue-900 bg-opacity-40 p-8 rounded-lg shadow-lg fade-in-section">
+                    <i class="fas fa-chess-rook fa-3x text-orange-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Castillos</h3>
+                    <p class="text-gray-300">Estructuras monumentales que pintan el cielo con secuencias de luz, color y sonido.</p>
+                </div>
+                <div class="bg-blue-900 bg-opacity-40 p-8 rounded-lg shadow-lg fade-in-section" style="transition-delay: 150ms;">
+                    <i class="fas fa-music fa-3x text-orange-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Piromusicales</h3>
+                    <p class="text-gray-300">Un espectáculo perfectamente sincronizado donde los fuegos artificiales danzan al ritmo de la música.</p>
+                </div>
+                <div class="bg-blue-900 bg-opacity-40 p-8 rounded-lg shadow-lg fade-in-section" style="transition-delay: 300ms;">
+                    <i class="fas fa-fire fa-3x text-orange-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Efectos Especiales</h3>
+                    <p class="text-gray-300">Chispas, humo, fuentes y cascadas de luz para producciones y eventos en interiores o escenarios.</p>
+                </div>
+                <div class="bg-blue-900 bg-opacity-40 p-8 rounded-lg shadow-lg fade-in-section" style="transition-delay: 450ms;">
+                     <i class="fas fa-font fa-3x text-orange-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Letras y Logos</h3>
+                    <p class="text-gray-300">Inmortaliza un nombre, iniciales o el logo de tu marca con pirotecnia de alta precisión.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-20 bg-black bg-opacity-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="fade-in-section">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">Momentos que Iluminamos</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="overflow-hidden rounded-lg shadow-lg fade-in-section"><img src="image_bd6385.jpg" alt="Fuegos artificiales coloridos" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"></div>
+                <div class="overflow-hidden rounded-lg shadow-lg fade-in-section lg:col-span-2"><img src="image_bd63a2.jpg" alt="Explosión de fuegos artificiales" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"></div>
+                <div class="overflow-hidden rounded-lg shadow-lg fade-in-section lg:col-span-2"><img src="image_bd63c4.jpg" alt="Letrero pirotécnico" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"></div>
+                <div class="overflow-hidden rounded-lg shadow-lg fade-in-section"><img src="image_bd6385.jpg" alt="Evento con fuegos artificiales" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center fade-in-section">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Contacta con Nosotros</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto mb-12">¿Listo para hacer que tu evento sea inolvidable? Envíanos un mensaje.</p>
+            </div>
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="md:w-1/2 fade-in-section">
+                    <div class="bg-blue-900 bg-opacity-40 p-8 rounded-lg mb-6">
+                        <h3 class="text-xl font-bold flex items-center"><i class="fab fa-whatsapp text-green-500 mr-3"></i>WhatsApp</h3>
+                        <p class="text-lg text-gray-300">866 236 2913</p>
+                    </div>
+                    <div class="bg-blue-900 bg-opacity-40 p-8 rounded-lg">
+                        <h3 class="text-xl font-bold flex items-center"><i class="fas fa-envelope text-orange-500 mr-3"></i>Correo Electrónico</h3>
+                        <p class="text-lg text-gray-300">contacto@pirona.com.mx</p>
+                    </div>
+                     <div class="text-center mt-8">
+                        <a href="https://wa.me/5218662362913?text=Hola,%20me%20gustaría%20cotizar%20un%20evento%20pirotécnico." target="_blank" class="btn-primary text-lg inline-block">
+                           ¡Cotiza por WhatsApp Ahora!
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 h-80 rounded-lg overflow-hidden shadow-lg fade-in-section" style="transition-delay: 150ms;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.344440625368!2d-100.9272986854196!3d25.42676998378939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86880d3811f3d67b%3A0x7d2e078c1b6f001!2sCatedral%20de%20Santiago%2C%20Saltillo!5e0!3m2!1ses!2smx!4v1664589980000" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black bg-opacity-30 py-8 text-center text-gray-400">
+        <div class="container mx-auto">
+            <p>&copy; 2025 PIRONA - Fuegos Pirotécnicos Nacionales. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
